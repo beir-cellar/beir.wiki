@@ -4,9 +4,9 @@
 
 [Installing BEIR](./Installing-beir)
 
-[Datasets Available](./Getting-started)
+[Datasets Available](./Datasets-available)
 
-[Multilingual Datasets](./Faster-search)
+[Multilingual Datasets](./Multilingual-datasets)
 
 [Custom Datasets](./Lower-memory-footprint)
 
@@ -16,8 +16,5 @@
 
 [Lexical Evaluation](./)
 
-[Faiss building blocks: clustering, PCA, quantization](./Faiss-building-blocks:-clustering,-PCA,-quantization)
-
-[Guidelines to choose an index](./Guidelines-to-choose-an-index)
 
 ## Additional information

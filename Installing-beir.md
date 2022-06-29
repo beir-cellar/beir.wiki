@@ -11,7 +11,7 @@ pip install beir
 ## Build or develop with BEIR
 
 ```python
-$ git clone https://github.com/benchmarkir/beir.git
+$ git clone https://github.com/beir-cellar/beir.git
 $ cd beir
 $ pip install -e .
 ```
