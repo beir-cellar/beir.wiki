@@ -59,3 +59,12 @@ reranker = Rerank(cross_encoder_model, batch_size=128)
 # Rerank top-100 results retrieved by BM25
 rerank_results = reranker.rerank(corpus, queries, bm25_results, top_k=100)
 ```
+
+
+### Disclaimer
+
+If you use any one of the implementations, please make sure to include the correct citation.
+
+If you implemented a model and wish to update any part of it, or do not want the model to be included, feel free to post an issue here or make a pull request! 
+
+If you implemented a model and wish to include your model in this library, feel free to post an issue here or make a pull request. Otherwise, if you want to evaluate the model on your own, see the following section.

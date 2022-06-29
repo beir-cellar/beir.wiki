@@ -4,6 +4,21 @@ The BEIR benchmark (originally) contains 18 retrieval datasets from diverse doma
 
 - Four private datasets: Send me an email on ``nandant@gmail.com`` for direct access of these datasets via a private google drive link. Please make sure you have the necessary licenses involved before you send in the email.
 
+## :beers: Download a BEIR dataset
+
+To load one of the already preprocessed datasets in your current directory as follows:
+
+```python
+from beir import util
+from beir.datasets.data_loader import GenericDataLoader
+
+dataset = "scifact"
+url = "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/{}.zip".format(dataset)
+data_path = util.download_and_unzip(url, "datasets")
+corpus, queries, qrels = GenericDataLoader(data_folder=data_path).load(split="test")
+```
+This will download the ``scifact`` dataset under the ``datasets`` directory.
+
 ## :beers: Available Datasets
 
 Command to generate md5hash using Terminal:  ``md5hash filename.zip``.
@@ -29,3 +44,12 @@ Command to generate md5hash using Terminal:  ``md5hash filename.zip``.
 | Climate-FEVER| [Homepage](http://climatefever.ai) | ``climate-fever``|``test``|  1,535     |  5.42M |  3.0 |  [Link](https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/climate-fever.zip)  | ``8b66f0a9126c521bae2bde127b4dc99d`` |
 | SciFact| [Homepage](https://github.com/allenai/scifact) | ``scifact``| ``train``<br>``test``|  300     |  5K    |  1.1 |  [Link](https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip)  | ``5f7d1de60b170fc8027bb7898e2efca1`` |
 | Robust04 | [Homepage](https://trec.nist.gov/data/robust/04.guidelines.html) | ``robust04``| ``test``| 249  |  528K  |  69.9 |  No  |  [How to Reproduce?](https://github.com/beir-cellar/beir/blob/main/examples/dataset#3-robust04)  |
+
+
+### Disclaimer
+
+Similar to Tensorflow [datasets](https://github.com/tensorflow/datasets) or HuggingFace's [datasets](https://github.com/huggingface/datasets) library, we just downloaded and prepared public datasets. We only distribute these datasets in a specific format, but we do not vouch for their quality or fairness, or claim that you have license to use the dataset. It remains the user's responsibility to determine whether you as a user have permission to use the dataset under the dataset's license and to cite the right owner of the dataset.
+
+If you're a dataset owner and wish to update any part of it, or do not want your dataset to be included in this library, feel free to post an issue here or make a pull request!
+
+If you're a dataset owner and wish to include your dataset or model in this library, feel free to post an issue here or make a pull request!
