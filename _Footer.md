@@ -1,11 +1,2 @@
-To cite BEIR in your work, please use the following citations:
-
-```
-@inproceedings{thakur2021beir,
-    title={{BEIR}: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models},
-    author={Nandan Thakur and Nils Reimers and Andreas R{\"u}ckl{\'e} and Abhishek Srivastava and Iryna Gurevych},
-    booktitle={Thirty-fifth Conference on Neural Information Processing Systems Datasets and Benchmarks Track (Round 2)},
-    year={2021},
-    url={https://openreview.net/forum?id=wCu6T5xFjeJ}
-}
-```
+## 📚 Citation
+If you use the BEIR benchmark in your research, please cite the BEIR paper: https://openreview.net/forum?id=wCu6T5xFjeJ.
