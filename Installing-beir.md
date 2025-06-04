@@ -1,13 +1,21 @@
 # :beers: Installing BEIR
 
-One can install BEIR repository easily using a single line command. 
-Tested with python versions 3.6+.
+One can easily install the BEIR repository using a single command line. 
+Tested with Python versions 3.9+.
 
 ## [Stable] Using pip version 
 
 ```python
 pip install beir
 ```
+## [Optional] optional packages
+
+```python
+pip install beir[faiss]
+pip install beir[peft]
+...
+```
+
 ## Build or develop with BEIR
 
 ```python
