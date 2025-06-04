@@ -24,6 +24,7 @@ To easily understand and get your hands dirty with BEIR, we invite you to try ou
 |                          Name                |     Link     | Upto Date |
 | -------------------------------------------  |  ----------  | :-------: |
 | **Exact-search retrieval using Cohere Embed v4.0** :new: | [evaluate_cohere.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/evaluation/apis/evaluate_cohere.py) | ✅ |
+| **Exact-search retrieval using VoyageAI** :new: | [evaluate_voyage.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/evaluation/apis/evaluate_voyage.py) | ✅ |
 
 
 ### :beers: Dense Retrieval (Evaluation)
@@ -67,9 +68,9 @@ To easily understand and get your hands dirty with BEIR, we invite you to try ou
 | Train SBERT with Inbatch negatives| [train_sbert.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_sbert.py) | :x: |
 | Train SBERT with BM25 hard negatives| [train_sbert_BM25_hardnegs.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_sbert_BM25_hardnegs.py) | :x: |
 | Train MSMARCO SBERT with BM25 Negatives | [train_msmarco_v2.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v2.py) | :x: |
-| Train (SOTA) MSMARCO SBERT with Mined Hard Negatives :new: | [train_msmarco_v3.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3.py) | :x: |
-| Train (SOTA) MSMARCO BPR with Mined Hard Negatives :new: | [train_msmarco_v3_bpr.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3_bpr.py) | :x: |
-| Train (SOTA) MSMARCO SBERT with Mined Hard Negatives (Margin-MSE) :new: | [train_msmarco_v3_margin_MSE.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3_margin_MSE.py) | :x: |
+| Train (SOTA) MSMARCO SBERT with Mined Hard Negatives | [train_msmarco_v3.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3.py) | :x: |
+| Train (SOTA) MSMARCO BPR with Mined Hard Negatives | [train_msmarco_v3_bpr.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3_bpr.py) | :x: |
+| Train (SOTA) MSMARCO SBERT with Mined Hard Negatives (Margin-MSE) | [train_msmarco_v3_margin_MSE.py](https://github.com/beir-cellar/beir/blob/main/examples/retrieval/training/train_msmarco_v3_margin_MSE.py) | :x: |
 
 ### :beers: Question Generation --- Outdated
 > I highly recommend using state-of-the-art LLMs for question generation these days using [vLLM](https://github.com/vllm-project/vllm).
@@ -78,7 +79,7 @@ To easily understand and get your hands dirty with BEIR, we invite you to try ou
 | -------------------------------------------  |  ----------  | :--------: |
 | Synthetic Query Generation using T5-model | [query_gen.py](https://github.com/beir-cellar/beir/blob/main/examples/generation/query_gen.py) | :x: |
 | (GenQ) Synthetic QG using T5-model + fine-tuning SBERT | [query_gen_and_train.py](https://github.com/beir-cellar/beir/blob/main/examples/generation/query_gen_and_train.py) | :x: |
-| Synthetic Query Generation using Multiple GPU and T5 :new: | [query_gen_multi_gpu.py](https://github.com/beir-cellar/beir/blob/main/examples/generation/query_gen_multi_gpu.py) | :x: |
+| Synthetic Query Generation using Multiple GPU and T5 | [query_gen_multi_gpu.py](https://github.com/beir-cellar/beir/blob/main/examples/generation/query_gen_multi_gpu.py) | :x: |
 
 ### :beers: Benchmarking (Evaluation) --- Outdated
 
